@@ -1,8 +1,8 @@
 {
   "configVersion": 1,
-  "timestamp": 1794784231450,
+  "timestamp": 1798262137390,
   "appData": "Fonlow.ColorBlindTest.ServiceWorker",
-  "index": "/cbt/pt/index.html",
+  "index": "/pt/index.html",
   "assetGroups": [
     {
       "name": "appRoot",
@@ -12,9 +12,9 @@
         "ignoreVary": true
       },
       "urls": [
-        "/cbt/pt/index.html",
-        "/cbt/pt/manifest.webmanifest",
-        "/cbt/pt/styles-V7VKO7SW.css"
+        "/pt/index.html",
+        "/pt/manifest.webmanifest",
+        "/pt/styles-NDVNP2XJ.css"
       ],
       "patterns": []
     },
@@ -26,9 +26,12 @@
         "ignoreVary": true
       },
       "urls": [
-        "/cbt/pt/main-GDB6XJ6A.js",
-        "/cbt/pt/polyfills-L4LJGNHF.js",
-        "/cbt/pt/scripts-WGWVJJRX.js"
+        "/pt/main-5BDL7GLU.js",
+        "/pt/ngsw-worker.js",
+        "/pt/polyfills-L4LJGNHF.js",
+        "/pt/safety-worker.js",
+        "/pt/scripts-VOYI3P6P.js",
+        "/pt/worker-basic.min.js"
       ],
       "patterns": []
     },
@@ -40,43 +43,42 @@
         "ignoreVary": true
       },
       "urls": [
-        "/cbt/pt/assets/icons/clipboard-copy.svg",
-        "/cbt/pt/assets/icons/fan.svg",
-        "/cbt/pt/assets/icons/icon-128x128.png",
-        "/cbt/pt/assets/icons/icon-144x144.png",
-        "/cbt/pt/assets/icons/icon-152x152.png",
-        "/cbt/pt/assets/icons/icon-16x16.png",
-        "/cbt/pt/assets/icons/icon-192x192.png",
-        "/cbt/pt/assets/icons/icon-32x32.png",
-        "/cbt/pt/assets/icons/icon-384x384.png",
-        "/cbt/pt/assets/icons/icon-512x512.png",
-        "/cbt/pt/assets/icons/icon-72x72.png",
-        "/cbt/pt/assets/icons/icon-96x96.png",
-        "/cbt/pt/assets/icons/jian.svg",
-        "/cbt/pt/media/material-symbols-outlined-latin-400-normal-2D77PVQS.woff",
-        "/cbt/pt/media/material-symbols-outlined-latin-400-normal-FN7LBJA7.woff2"
+        "/pt/assets/icons/clipboard-copy.svg",
+        "/pt/assets/icons/fan.svg",
+        "/pt/assets/icons/icon-128x128.png",
+        "/pt/assets/icons/icon-144x144.png",
+        "/pt/assets/icons/icon-152x152.png",
+        "/pt/assets/icons/icon-16x16.png",
+        "/pt/assets/icons/icon-192x192.png",
+        "/pt/assets/icons/icon-32x32.png",
+        "/pt/assets/icons/icon-384x384.png",
+        "/pt/assets/icons/icon-512x512.png",
+        "/pt/assets/icons/icon-72x72.png",
+        "/pt/assets/icons/icon-96x96.png",
+        "/pt/assets/icons/jian.svg",
+        "/pt/media/material-symbols-outlined-icons-400-normal-RCGQT6AC.woff2"
       ],
       "patterns": []
     },
     {
       "name": "assets",
-      "installMode": "lazy",
+      "installMode": "prefetch",
       "updateMode": "prefetch",
       "cacheQueryOptions": {
         "ignoreVary": true
       },
       "urls": [
-        "/cbt/pt/assets/README.md",
-        "/cbt/pt/assets/docs/TestContent.md",
-        "/cbt/pt/assets/fonts/roboto-v30-latin/roboto-v30-latin-regular.woff2",
-        "/cbt/pt/assets/screenshots/cb_ipad.png",
-        "/cbt/pt/assets/screenshots/cb_result.png",
-        "/cbt/pt/assets/screenshots/cb_standard.png",
-        "/cbt/pt/assets/screenshots/cb_test.png",
-        "/cbt/pt/assets/themes/azure-blue.css",
-        "/cbt/pt/assets/themes/cyan-orange.css",
-        "/cbt/pt/assets/themes/magenta-violet.css",
-        "/cbt/pt/assets/themes/rose-red.css"
+        "/pt/assets/README.md",
+        "/pt/assets/docs/TestContent.md",
+        "/pt/assets/fonts/roboto-v30-latin/roboto-v30-latin-regular.woff2",
+        "/pt/assets/screenshots/cb_ipad.png",
+        "/pt/assets/screenshots/cb_result.png",
+        "/pt/assets/screenshots/cb_standard.png",
+        "/pt/assets/screenshots/cb_test.png",
+        "/pt/assets/themes/azure-blue.css",
+        "/pt/assets/themes/cyan-orange.css",
+        "/pt/assets/themes/magenta-violet.css",
+        "/pt/assets/themes/rose-red.css"
       ],
       "patterns": []
     }
@@ -110,42 +112,44 @@
       "cacheQueryOptions": {
         "ignoreVary": true
       },
-      "version": 5
+      "version": 6
     }
   ],
   "hashTable": {
-    "/cbt/pt/assets/README.md": "71ab9949093530e4015f6f2af47bb7f614d66a18",
-    "/cbt/pt/assets/docs/TestContent.md": "e2efd64fa5a5a00c6efb201956964979624fee0a",
-    "/cbt/pt/assets/fonts/roboto-v30-latin/roboto-v30-latin-regular.woff2": "7ca9c5967f3bb8bffeab24b639b49c1e7d03fa52",
-    "/cbt/pt/assets/icons/clipboard-copy.svg": "f45b60a2faea6534b1f9a09a58c00b3821503474",
-    "/cbt/pt/assets/icons/fan.svg": "849ea3320cad4020280e47c9663da502b6971562",
-    "/cbt/pt/assets/icons/icon-128x128.png": "9f68dc0af82be5f4c37d0de36392cfd70f6a9314",
-    "/cbt/pt/assets/icons/icon-144x144.png": "38ecb500d5f7feac82f3b0fbcd5e3aff1db6843c",
-    "/cbt/pt/assets/icons/icon-152x152.png": "6a20a7322433ee9b8ce8310199b11f3fc75b1881",
-    "/cbt/pt/assets/icons/icon-16x16.png": "ba55f4afca0d898263164592627fa20f24dd226f",
-    "/cbt/pt/assets/icons/icon-192x192.png": "baef5acbba0f99e9ddf3a11c7f355499a00ddcde",
-    "/cbt/pt/assets/icons/icon-32x32.png": "f106b419c5ac30dbb2be0c7a05c7df02f6417c98",
-    "/cbt/pt/assets/icons/icon-384x384.png": "edb69c0e8431b42436f5421c9ae6c9449600b589",
-    "/cbt/pt/assets/icons/icon-512x512.png": "1d673b11cbe0ec6d57e16836df775eb573df7fad",
-    "/cbt/pt/assets/icons/icon-72x72.png": "36f8576a1a9b85af68e8d1e5fc28f15291fbe868",
-    "/cbt/pt/assets/icons/icon-96x96.png": "37e874a5e4f87e02e5019ba2ad2d25c580a69495",
-    "/cbt/pt/assets/icons/jian.svg": "378f17ab888b4e6171404ecd7895bb2565744a8d",
-    "/cbt/pt/assets/screenshots/cb_ipad.png": "edbce7d81d3572a4eb0b0f183247d06b050ec845",
-    "/cbt/pt/assets/screenshots/cb_result.png": "7aa3c8274fe0c3e8b0c10eb19cf298f20a4b4e90",
-    "/cbt/pt/assets/screenshots/cb_standard.png": "544b6a1c16768a78978424b647e6d187fc63935d",
-    "/cbt/pt/assets/screenshots/cb_test.png": "991344d49d80682c48ccd56a1ef949d6dd712e5a",
-    "/cbt/pt/assets/themes/azure-blue.css": "0e1e194e9448a11b80b3022a65a01cc21eae6b7c",
-    "/cbt/pt/assets/themes/cyan-orange.css": "db756b0d1f88bee9cbfc8c5417203f67eb690086",
-    "/cbt/pt/assets/themes/magenta-violet.css": "7a58db77acee34a257c0c6c1dc360fa7f3142f6c",
-    "/cbt/pt/assets/themes/rose-red.css": "b39d843369c203984c6a04c702b4cd30ac47a98a",
-    "/cbt/pt/index.html": "61477637c143218cadc10ad98cc2da3683c5edb5",
-    "/cbt/pt/main-GDB6XJ6A.js": "7799ac5ad2d3df1ee6cd7001ef44c85212e95164",
-    "/cbt/pt/manifest.webmanifest": "93d7125e44f140ab5a8926f938a0bd9667c9fc78",
-    "/cbt/pt/media/material-symbols-outlined-latin-400-normal-2D77PVQS.woff": "7d288e9d114f6e63f48278a094e8b39a8386f38f",
-    "/cbt/pt/media/material-symbols-outlined-latin-400-normal-FN7LBJA7.woff2": "f01a409a39f98b51d7b37b241a524e5d32d7af17",
-    "/cbt/pt/polyfills-L4LJGNHF.js": "31cfeea59da0a29e870fc71fb208ebe00b692d7f",
-    "/cbt/pt/scripts-WGWVJJRX.js": "6b26391bb42b1118ae3b73d4b5784f4cf6f4ab51",
-    "/cbt/pt/styles-V7VKO7SW.css": "c0cb944a08b8eb2f4738a6a11859c349cd18fe2e"
+    "/pt/assets/README.md": "71ab9949093530e4015f6f2af47bb7f614d66a18",
+    "/pt/assets/docs/TestContent.md": "e2efd64fa5a5a00c6efb201956964979624fee0a",
+    "/pt/assets/fonts/roboto-v30-latin/roboto-v30-latin-regular.woff2": "7ca9c5967f3bb8bffeab24b639b49c1e7d03fa52",
+    "/pt/assets/icons/clipboard-copy.svg": "f45b60a2faea6534b1f9a09a58c00b3821503474",
+    "/pt/assets/icons/fan.svg": "849ea3320cad4020280e47c9663da502b6971562",
+    "/pt/assets/icons/icon-128x128.png": "9f68dc0af82be5f4c37d0de36392cfd70f6a9314",
+    "/pt/assets/icons/icon-144x144.png": "38ecb500d5f7feac82f3b0fbcd5e3aff1db6843c",
+    "/pt/assets/icons/icon-152x152.png": "6a20a7322433ee9b8ce8310199b11f3fc75b1881",
+    "/pt/assets/icons/icon-16x16.png": "ba55f4afca0d898263164592627fa20f24dd226f",
+    "/pt/assets/icons/icon-192x192.png": "baef5acbba0f99e9ddf3a11c7f355499a00ddcde",
+    "/pt/assets/icons/icon-32x32.png": "f106b419c5ac30dbb2be0c7a05c7df02f6417c98",
+    "/pt/assets/icons/icon-384x384.png": "edb69c0e8431b42436f5421c9ae6c9449600b589",
+    "/pt/assets/icons/icon-512x512.png": "1d673b11cbe0ec6d57e16836df775eb573df7fad",
+    "/pt/assets/icons/icon-72x72.png": "36f8576a1a9b85af68e8d1e5fc28f15291fbe868",
+    "/pt/assets/icons/icon-96x96.png": "37e874a5e4f87e02e5019ba2ad2d25c580a69495",
+    "/pt/assets/icons/jian.svg": "378f17ab888b4e6171404ecd7895bb2565744a8d",
+    "/pt/assets/screenshots/cb_ipad.png": "edbce7d81d3572a4eb0b0f183247d06b050ec845",
+    "/pt/assets/screenshots/cb_result.png": "7aa3c8274fe0c3e8b0c10eb19cf298f20a4b4e90",
+    "/pt/assets/screenshots/cb_standard.png": "544b6a1c16768a78978424b647e6d187fc63935d",
+    "/pt/assets/screenshots/cb_test.png": "991344d49d80682c48ccd56a1ef949d6dd712e5a",
+    "/pt/assets/themes/azure-blue.css": "0e1e194e9448a11b80b3022a65a01cc21eae6b7c",
+    "/pt/assets/themes/cyan-orange.css": "db756b0d1f88bee9cbfc8c5417203f67eb690086",
+    "/pt/assets/themes/magenta-violet.css": "7a58db77acee34a257c0c6c1dc360fa7f3142f6c",
+    "/pt/assets/themes/rose-red.css": "b39d843369c203984c6a04c702b4cd30ac47a98a",
+    "/pt/index.html": "305e0dde79ce921dffa07a0a196d90be9ec00c2b",
+    "/pt/main-5BDL7GLU.js": "1d31eb01702d5e04b8d160715c7715c2b3341054",
+    "/pt/manifest.webmanifest": "f5404dda04e1aa6a05f55312f1411e1235184c30",
+    "/pt/media/material-symbols-outlined-icons-400-normal-RCGQT6AC.woff2": "f712bb0bd103736daaa18aca80068efebf22f30c",
+    "/pt/ngsw-worker.js": "ad881d4f5df7b2015c7cead162f224470623dcbd",
+    "/pt/polyfills-L4LJGNHF.js": "31cfeea59da0a29e870fc71fb208ebe00b692d7f",
+    "/pt/safety-worker.js": "3b3c24f5fca13ee61325298c2009282aeef273c7",
+    "/pt/scripts-VOYI3P6P.js": "54040e38b8968cf1588bdf33408bfab873f4f915",
+    "/pt/styles-NDVNP2XJ.css": "06d6ffadc427eaec3d62b9fa6c24947ba5571f59",
+    "/pt/worker-basic.min.js": "3b3c24f5fca13ee61325298c2009282aeef273c7"
   },
   "navigationUrls": [
     {
